@@ -1,0 +1,26 @@
+@use '@angular/material' as mat;
+
+html {
+  color-scheme: light;
+  @include mat.theme((
+    color: (primary: mat.$azure-palette, tertiary: mat.$orange-palette),
+    typography: Inter,
+    density: 0,
+  ));
+}
+:root {
+  --fc-bg: #f5f7fb;
+  --fc-surface: #ffffff;
+  --fc-ink: #0f1b2d;
+  --fc-muted: #5b6b82;
+  --fc-accent: #0b6bcb;
+  --fc-border: #e3e8f0;
+}
+html, body { height: 100%; margin: 0; background: var(--fc-bg); color: var(--fc-ink); font-family: Inter, system-ui, sans-serif; }
+.material-symbols-outlined { font-variation-settings: 'FILL' 0, 'wght' 400; }
+.fc-page { padding: 24px; max-width: 1280px; margin: 0 auto; }
+.fc-page h1 { font-size: 22px; font-weight: 600; margin: 0 0 4px; }
+.fc-page .fc-sub { color: var(--fc-muted); margin: 0 0 24px; }
+.fc-card { background: var(--fc-surface); border: 1px solid var(--fc-border); border-radius: 12px; padding: 20px; }
+.fc-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+@media (max-width: 600px) { .fc-page { padding: 16px; } }

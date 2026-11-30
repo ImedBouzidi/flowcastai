@@ -1,0 +1,2 @@
+order_ref,supplier_code,order_date,status,sku,quantity
+PO-1001,SUP-01,2026-10-03,PLACED,SKU-001,200
